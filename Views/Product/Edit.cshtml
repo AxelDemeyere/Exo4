@@ -1,0 +1,31 @@
+﻿@model Product
+
+<form method="post" action="Edit">
+    @Html.HiddenFor(m => m.Id)
+
+    <div>
+        @Html.LabelFor(m => m.Name)
+        @Html.TextBoxFor(m => m.Name)
+        @Html.ValidationMessageFor(m => m.Name)
+    </div>
+    <div>
+        @Html.LabelFor(m => m.Price)
+        @Html.TextBoxFor(m => m.Price)
+        @Html.ValidationMessageFor(m => m.Price)
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.Stock)
+        @Html.TextBoxFor(m => m.Stock)
+        @Html.ValidationMessageFor(m => m.Stock)
+    </div>
+
+    <div>
+        @Html.LabelFor(m => m.IsOnDiscount)
+        @Html.CheckBoxFor(m => m.IsOnDiscount)
+    </div>
+
+
+    <button type="submit">Modifier</button>
+</form>
+
